@@ -43,6 +43,17 @@ export default function KontaktPage() {
               </div>
               <div>
                 <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-amber-deep">
+                  E-Mail
+                </p>
+                <a
+                  href={`mailto:${site.email}`}
+                  className="mt-2 block text-lg text-ink hover:text-amber-deep"
+                >
+                  {site.email}
+                </a>
+              </div>
+              <div>
+                <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-amber-deep">
                   Instagram
                 </p>
                 <a

@@ -9,17 +9,19 @@ export const site = {
   whatsappHref: "https://wa.me/4915231655018",
   instagram: "https://www.instagram.com/win.studio2024_/",
   instagramHandle: "@win.studio2024_",
+  email: "win.studio2024@icloud.com",
+  owner: "Iryna Profatilova",
   address: "Gießener Str. 4",
   zip: "35305 Grünberg",
 } as const;
 
 export const openingHours = [
   { day: "Montag", hours: "Geschlossen" },
-  { day: "Dienstag", hours: "9:00–18:00" },
-  { day: "Mittwoch", hours: "9:00–18:00" },
-  { day: "Donnerstag", hours: "10:00–19:00" },
-  { day: "Freitag", hours: "10:00–19:00" },
-  { day: "Samstag", hours: "9:00–18:00" },
+  { day: "Dienstag", hours: "09:00–18:30" },
+  { day: "Mittwoch", hours: "09:00–18:30" },
+  { day: "Donnerstag", hours: "09:00–18:30" },
+  { day: "Freitag", hours: "09:00–18:30" },
+  { day: "Samstag", hours: "09:00–18:30" },
   { day: "Sonntag", hours: "Geschlossen" },
 ] as const;
 

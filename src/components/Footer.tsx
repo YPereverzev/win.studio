@@ -67,6 +67,17 @@ export function Footer() {
           </div>
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-mist/45">
+              E-Mail
+            </p>
+            <a
+              href={`mailto:${site.email}`}
+              className="mt-2 block text-sm text-mist/75 hover:text-amber-soft"
+            >
+              {site.email}
+            </a>
+          </div>
+          <div>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-mist/45">
               Unsere Adresse
             </p>
             <p className="mt-2 text-sm leading-relaxed text-mist/75">
@@ -86,8 +97,19 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-white/5 px-5 py-5 text-center text-xs text-mist/40 lg:px-8">
-        © {new Date().getFullYear()} {site.name}
+      <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 border-t border-white/5 px-5 py-5 text-center text-xs text-mist/40 lg:px-8">
+        <span>
+          © {new Date().getFullYear()} {site.name}
+        </span>
+        <Link href="/impressum" className="hover:text-amber-soft">
+          Impressum
+        </Link>
+        <Link href="/impressum#agb" className="hover:text-amber-soft">
+          AGB
+        </Link>
+        <Link href="/impressum#datenschutz" className="hover:text-amber-soft">
+          Datenschutz
+        </Link>
       </div>
     </footer>
   );
