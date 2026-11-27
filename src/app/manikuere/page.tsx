@@ -5,7 +5,6 @@ import { Faq } from "@/components/Faq";
 import { PageHero } from "@/components/PageHero";
 import { PriceTable } from "@/components/PriceTable";
 import { Reveal } from "@/components/Reveal";
-import { WorkSlider } from "@/components/WorkSlider";
 import {
   faqsMani,
   images,
@@ -66,20 +65,6 @@ export default function ManikuerePage() {
           </Reveal>
         </div>
       </section>
-
-      {/* <section className="bg-mist px-5 pb-20 lg:px-8">
-        <div className="mx-auto max-w-7xl">
-          <Reveal>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-amber-deep">
-              Ergebnisse
-            </p>
-            <h2 className="mt-3 font-display text-3xl tracking-tight text-ink sm:text-4xl">
-              Arbeiten aus dem Studio
-            </h2>
-          </Reveal>
-          <WorkSlider photos={nailWorkPhotos} />
-        </div>
-      </section> */}
 
       <section className="bg-mist-warm px-5 py-20 lg:px-8">
         <div className="mx-auto grid max-w-7xl gap-16 lg:grid-cols-2">
