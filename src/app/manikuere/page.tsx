@@ -5,12 +5,13 @@ import { Faq } from "@/components/Faq";
 import { PageHero } from "@/components/PageHero";
 import { PriceTable } from "@/components/PriceTable";
 import { Reveal } from "@/components/Reveal";
+import { WorkSlider } from "@/components/WorkSlider";
 import {
   faqsMani,
   images,
-  manicureExpressPrices,
+  nailWorkPhotos,
   manicurePrices,
-  pedicureExpressPrices,
+  nailExtensionPrices,
   pedicurePrices,
   spaPrices,
   site,
@@ -43,9 +44,9 @@ export default function ManikuerePage() {
             </h2>
             <p className="mt-5 text-sm leading-relaxed text-ink-muted sm:text-base">
               Ob dezente Naturpflege oder ausdrucksstarkes Design: Wir formen,
-              pflegen und veredeln Ihre Nägel mit hochwertigen Produkten.
-              Wählen Sie zwischen Basis-Behandlung oder erweiterter Spa-Pflege
-              mit Peeling, Massage und Lack.
+              pflegen und veredeln Ihre Nägel mit hochwertigen Produkten. Wählen
+              Sie zwischen Basis-Behandlung oder erweiterter Spa-Pflege mit
+              Peeling, Massage und Lack.
             </p>
             <p className="mt-4 text-sm leading-relaxed text-ink-muted sm:text-base">
               Fußpflege ist mehr als Kosmetik — regelmäßige Pediküre hält Haut
@@ -55,8 +56,8 @@ export default function ManikuerePage() {
           <Reveal delay={100}>
             <div className="relative aspect-[4/5] overflow-hidden">
               <Image
-                src={images.hands}
-                alt="Maniküre Detail"
+                src={nailWorkPhotos[0].src}
+                alt={nailWorkPhotos[0].alt}
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -66,15 +67,26 @@ export default function ManikuerePage() {
         </div>
       </section>
 
+      {/* <section className="bg-mist px-5 pb-20 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <Reveal>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-amber-deep">
+              Ergebnisse
+            </p>
+            <h2 className="mt-3 font-display text-3xl tracking-tight text-ink sm:text-4xl">
+              Arbeiten aus dem Studio
+            </h2>
+          </Reveal>
+          <WorkSlider photos={nailWorkPhotos} />
+        </div>
+      </section> */}
+
       <section className="bg-mist-warm px-5 py-20 lg:px-8">
         <div className="mx-auto grid max-w-7xl gap-16 lg:grid-cols-2">
           <PriceTable title="Maniküre" rows={manicurePrices} />
-          <PriceTable title="Express-Maniküre" rows={manicureExpressPrices} />
+          <PriceTable title="Nagelverlängerung" rows={nailExtensionPrices} />
           <PriceTable title="Pediküre" rows={pedicurePrices} />
-          <div className="space-y-16">
-            <PriceTable title="Express-Pediküre" rows={pedicureExpressPrices} />
-            <PriceTable title="Spa" rows={spaPrices} />
-          </div>
+          <PriceTable title="Spa" rows={spaPrices} />
         </div>
       </section>
 

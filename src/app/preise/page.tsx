@@ -5,15 +5,11 @@ import { PriceTable } from "@/components/PriceTable";
 import {
   browPrices,
   images,
-  lashExpressNote,
-  lashExpressPrices,
   lashJuniorPrices,
   lashRefillNote,
-  lashRemovalPrices,
   lashTopPrices,
-  manicureExpressPrices,
   manicurePrices,
-  pedicureExpressPrices,
+  nailExtensionPrices,
   pedicurePrices,
   spaPrices,
   waxingPrices,
@@ -40,33 +36,30 @@ export default function PreisePage() {
           <div className="grid gap-16 lg:grid-cols-2">
             <PriceTable title="Maniküre" rows={manicurePrices} />
             <div className="space-y-16">
-              <PriceTable title="Express-Maniküre" rows={manicureExpressPrices} />
+              <PriceTable title="Nagelverlängerung" rows={nailExtensionPrices} />
               <PriceTable title="Spa" rows={spaPrices} />
             </div>
           </div>
           <div className="grid gap-16 lg:grid-cols-2">
             <PriceTable title="Pediküre" rows={pedicurePrices} />
-            <PriceTable title="Express-Pediküre" rows={pedicureExpressPrices} />
-          </div>
-          <div className="grid gap-16 lg:grid-cols-2">
-            <div>
-              <PriceTable title="Wimpern — Top Master" rows={lashTopPrices} />
-              <p className="mt-4 text-sm text-ink-muted">{lashRefillNote}</p>
-            </div>
-            <div>
-              <PriceTable title="Wimpern — Junior Master" rows={lashJuniorPrices} />
-              <p className="mt-4 text-sm text-ink-muted">{lashRefillNote}</p>
-            </div>
           </div>
           <div className="grid gap-16 lg:grid-cols-2">
             <div>
               <PriceTable
-                title="Express-Wimpernverlängerung"
-                rows={lashExpressPrices}
+                title="Wimpern — Top Master"
+                rows={lashTopPrices}
               />
-              <p className="mt-4 text-sm text-ink-muted">{lashExpressNote}</p>
+              <p className="mt-2 text-sm text-ink-muted">10 Jahre Erfahrung</p>
+              <p className="mt-2 text-sm text-ink-muted">{lashRefillNote}</p>
             </div>
-            <PriceTable title="Entfernung" rows={lashRemovalPrices} />
+            <div>
+              <PriceTable
+                title="Wimpern — Junior Master"
+                rows={lashJuniorPrices}
+              />
+              <p className="mt-2 text-sm text-ink-muted">2 Jahre Erfahrung</p>
+              <p className="mt-2 text-sm text-ink-muted">{lashRefillNote}</p>
+            </div>
           </div>
           <div className="grid gap-16 lg:grid-cols-2">
             <PriceTable

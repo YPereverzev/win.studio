@@ -56,47 +56,43 @@ export const services = [
 ] as const;
 
 export const manicurePrices = [
-  { label: "Maniküre mit Gellack", price: "48 €" },
-  { label: "Maniküre mit French Gellack oder Design", price: "53 €" },
-  { label: "Spa Maniküre mit Gellack", price: "58 €" },
-  { label: "Spa Maniküre mit French Gellack oder Design", price: "63 €" },
-  { label: "Maniküre ohne Lack", price: "35 €" },
-  { label: "Spa Maniküre ohne Lack", price: "45 €" },
-  { label: "Nagelverlängerung", price: "70 €" },
-  { label: "Nagelverlängerung mit French Gellack oder Design", price: "75 €" },
-  { label: "Spa Maniküre mit Nagelverlängerung", price: "80 €" },
+  { label: "Maniküre mit Gellack & Gelverstärkung", price: "55 €" },
   {
-    label: "Spa Maniküre mit Nagelverlängerung mit French Gellack oder Design",
-    price: "85 €",
+    label: "Maniküre mit Gellack & Gelverstärkung mit French oder Design",
+    price: "60 €",
   },
-  { label: "Nagelverlängerung Ausfüllen", price: "60 €" },
-  { label: "Nagelverlängerung Ausfüllen mit French oder Design", price: "65 €" },
+  { label: "Spa Maniküre mit Gellack & Gelverstärkung", price: "63 €" },
+  {
+    label: "Spa Maniküre mit Gellack & Gelverstärkung mit French oder Design",
+    price: "68 €",
+  },
+  { label: "Maniküre ohne Lack", price: "35 €" },
+  { label: "Maniküre mit normalem Lack", price: "40 €" },
+  { label: "Spa Maniküre ohne Lack", price: "45 €" },
+] as const;
+
+export const nailExtensionPrices = [
+  { label: "Nagelverlängerung", price: "75 €" },
+  { label: "Nagelverlängerung mit French oder Design", price: "80 €" },
+  { label: "Spa Maniküre mit Nagelverlängerung", price: "85 €" },
+  {
+    label: "Spa Maniküre mit Nagelverlängerung mit French oder Design",
+    price: "90 €",
+  },
+  { label: "Nagelverlängerung Ausfüllen", price: "65 €" },
+  { label: "Nagelverlängerung Ausfüllen mit French oder Design", price: "70 €" },
   { label: "Nagelverlängerung oder Gellack entfernen", price: "20 €" },
 ] as const;
 
-export const manicureExpressPrices = [
-  { label: "Maniküre-Express mit Gellack", price: "30 €" },
-  { label: "Maniküre-Express mit French Gellack oder Design", price: "35 €" },
-  { label: "Nagelverlängerung-Express mit Akryl-Gel", price: "50 €" },
-  { label: "Nagelverlängerung-Express mit French oder Design", price: "55 €" },
-  { label: "Nagelverlängerung-Express mit Akryl-Gel Ausfüllen", price: "45 €" },
-  {
-    label: "Nagelverlängerung-Express Ausfüllen mit French oder Design",
-    price: "50 €",
-  },
-] as const;
-
 export const pedicurePrices = [
-  { label: "Pediküre mit Gellack", price: "53 €" },
-  { label: "Pediküre mit French oder Design", price: "58 €" },
-  { label: "Spa Pediküre mit Gellack", price: "63 €" },
-  { label: "Spa Pediküre mit Gellack mit French oder Design", price: "68 €" },
+  { label: "Pediküre mit Gellack", price: "58 €" },
+  { label: "Pediküre mit French oder Design", price: "63 €" },
+  { label: "Spa Pediküre mit Gellack", price: "68 €" },
+  { label: "Spa Pediküre mit French oder Design", price: "73 €" },
+  { label: "Pediküre mit normalem Lack", price: "48 €" },
   { label: "Pediküre ohne Lack", price: "43 €" },
-  { label: "Spa Pediküre ohne Lack", price: "53 €" },
-] as const;
-
-export const pedicureExpressPrices = [
-  { label: "Pediküre-Express mit Gellack (nur Nagel)", price: "35 €" },
+  { label: "Spa Pediküre ohne Lack", price: "58 €" },
+  { label: "Express-Pediküre mit Gellack ohne Fußpflege", price: "40 €" },
 ] as const;
 
 export const spaPrices = [
@@ -131,32 +127,13 @@ export const lashJuniorPrices = [
 
 export const lashRefillNote = "Nach den 6 Wochen nur Neuanlage.";
 
-export const lashExpressPrices = [
-  { label: "Neuauflage", price: "70 €" },
-  { label: "Auffüllen bis 3 Wochen", price: "40 €" },
-  { label: "Auffüllen bis 4 Wochen", price: "50 €" },
-] as const;
-
-export const lashExpressNote = "Nach den 5 Wochen nur Neuanlage.";
-
-export const lashRemovalPrices = [
-  {
-    label: "Entfernung ohne anschließende Verlängerung",
-    price: "20 €",
-  },
-  {
-    label: "Entfernung mit anschließender Verlängerung",
-    price: "kostenlos",
-  },
-] as const;
-
 export const browPrices = [
   { label: "Augenbrauenkorrektur", price: "10 €" },
   { label: "Augenbrauen färben", price: "12 €" },
   { label: "Augenbrauen färben & zupfen", price: "20 €" },
-  { label: "Wimpernlaminierung", price: "55 €" },
+  { label: "Wimpernlifting", price: "55 €" },
   { label: "Augenbrauenlifting mit färben", price: "40 €" },
-  { label: "Wimpernfarben", price: "12 €" },
+  { label: "Wimpernfärben", price: "12 €" },
 ] as const;
 
 export const waxingPrices = [
@@ -239,7 +216,7 @@ export const faqsHome = [
   },
   {
     q: "Welche Wimpernverlängerungen gibt es?",
-    a: "Wir arbeiten mit der 1:1-Methode und Volumentechnik — Neuauflage oder Auffüllen, auch als Express. Dazu Augenbrauen, Wimpernlaminierung und Lifting.",
+    a: "Wir arbeiten mit der 1:1-Methode und Volumentechnik — Neuauflage oder Auffüllen, bei Top Master und Junior Master. Dazu Augenbrauen, Wimpernlifting und Wimpernfärben.",
   },
   {
     q: "Ist Waxing auch für empfindliche Haut geeignet?",
@@ -302,6 +279,16 @@ const assetBase = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 function salonPhoto(file: string) {
   return `${assetBase}/images/salon_photos/${file}`;
 }
+
+function workPhoto(file: string) {
+  return `${assetBase}/images/works/${file}`;
+}
+
+export const nailWorkPhotos = [
+  { src: workPhoto("manikuere-rose.jpg"), alt: "Maniküre in zartem Rosa" },
+  { src: workPhoto("manikuere-blumen.jpg"), alt: "Helle Maniküre" },
+  { src: workPhoto("pedikuere.jpg"), alt: "Pediküre in hellem Rosa" },
+] as const;
 
 /** Atmospheric stock imagery (Unsplash) — original, not from the source site */
 export const images = {

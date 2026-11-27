@@ -9,18 +9,15 @@ import {
   browPrices,
   faqsLashes,
   images,
-  lashExpressNote,
-  lashExpressPrices,
   lashJuniorPrices,
   lashRefillNote,
-  lashRemovalPrices,
   lashTopPrices,
 } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Wimpernverlängerung",
   description:
-    "1:1 und Volumentechnik in Grünberg — Neuauflage, Auffüllen und Express bei WIN.Studio.",
+    "1:1 und Volumentechnik in Grünberg — Neuauflage und Auffüllen bei WIN.Studio.",
 };
 
 const looks = [
@@ -33,8 +30,8 @@ const looks = [
     text: "Fächertechnik für mehr Dichte bei feinen oder lückigen Naturwimpern.",
   },
   {
-    title: "Express",
-    text: "Neuauflage oder Auffüllen in kürzerer Zeit — bis 4 Wochen, danach nur Neuanlage.",
+    title: "Wimpernlifting",
+    text: "Naturwimpern werden geliftet und können gefärbt werden — ohne Extensions.",
   },
 ];
 
@@ -108,20 +105,14 @@ export default function WimpernPage() {
         <div className="mx-auto grid max-w-7xl gap-16 lg:grid-cols-2">
           <div>
             <PriceTable title="Top Master" rows={lashTopPrices} />
-            <p className="mt-4 text-sm text-ink-muted">{lashRefillNote}</p>
+            <p className="mt-2 text-sm text-ink-muted">10 Jahre Erfahrung</p>
+            <p className="mt-2 text-sm text-ink-muted">{lashRefillNote}</p>
           </div>
           <div>
             <PriceTable title="Junior Master" rows={lashJuniorPrices} />
-            <p className="mt-4 text-sm text-ink-muted">{lashRefillNote}</p>
+            <p className="mt-2 text-sm text-ink-muted">2 Jahre Erfahrung</p>
+            <p className="mt-2 text-sm text-ink-muted">{lashRefillNote}</p>
           </div>
-          <div>
-            <PriceTable
-              title="Express-Wimpernverlängerung"
-              rows={lashExpressPrices}
-            />
-            <p className="mt-4 text-sm text-ink-muted">{lashExpressNote}</p>
-          </div>
-          <PriceTable title="Entfernung" rows={lashRemovalPrices} />
           <PriceTable
             title="Augenbrauen & Wimpernbehandlungen"
             rows={browPrices}

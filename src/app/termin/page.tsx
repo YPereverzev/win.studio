@@ -7,12 +7,10 @@ import { images, site } from "@/lib/site";
 
 const treatments = [
   "Maniküre",
-  "Express-Maniküre",
+  "Nagelverlängerung",
   "Pediküre",
-  "Express-Pediküre",
   "Wimpernverlängerung",
-  "Express-Wimpernverlängerung",
-  "Augenbrauen",
+  "Augenbrauen & Wimpernlifting",
   "Waxing",
 ];
 
