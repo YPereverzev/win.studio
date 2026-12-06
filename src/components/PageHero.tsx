@@ -18,10 +18,10 @@ export function PageHero({
         alt=""
         fill
         priority
-        className="object-cover opacity-55"
+        className="object-cover"
         sizes="100vw"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/80 to-ink/35" />
+      <div aria-hidden className="scrim-hero absolute inset-0" />
       <div className="absolute inset-0 grain" />
       <div className="relative mx-auto flex min-h-[58vh] max-w-7xl flex-col justify-end px-5 pb-16 pt-32 lg:px-8">
         {eyebrow ? (

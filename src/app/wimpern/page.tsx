@@ -74,10 +74,10 @@ export default function WimpernPage() {
       <section className="bg-ink px-5 py-20 text-mist lg:px-8">
         <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
           <Reveal>
-            <div className="relative aspect-[5/4] overflow-hidden">
+            <div className="relative aspect-[3/4] overflow-hidden">
               <Image
                 src={images.detail}
-                alt="Beauty Detail"
+                alt="Wimpernverlängerung unter der Lampe"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"

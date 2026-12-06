@@ -57,6 +57,36 @@ body {
   .link-underline:hover {
     background-size: 100% 1px;
   }
+
+  /* Darkest on the copy, clear toward the photo. Ink matches --ink. */
+  .scrim-hero {
+    pointer-events: none;
+    background:
+      linear-gradient(
+        to top,
+        color-mix(in srgb, var(--ink) 94%, transparent) 0%,
+        color-mix(in srgb, var(--ink) 78%, transparent) 32%,
+        color-mix(in srgb, var(--ink) 34%, transparent) 56%,
+        transparent 78%
+      ),
+      linear-gradient(
+        to bottom,
+        color-mix(in srgb, var(--ink) 76%, transparent) 0%,
+        color-mix(in srgb, var(--ink) 28%, transparent) 16%,
+        transparent 34%
+      );
+  }
+
+  .scrim-card {
+    pointer-events: none;
+    background: linear-gradient(
+      to top,
+      color-mix(in srgb, var(--ink) 94%, transparent) 0%,
+      color-mix(in srgb, var(--ink) 80%, transparent) 36%,
+      color-mix(in srgb, var(--ink) 26%, transparent) 60%,
+      transparent 78%
+    );
+  }
 }
 
 @keyframes steamRise {

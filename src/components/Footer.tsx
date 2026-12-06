@@ -8,8 +8,8 @@ export function Footer() {
         <div>
           <p className="font-display text-3xl tracking-tight">{site.name}</p>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-mist/65">
-            Nagelstudio in {site.city} für Maniküre, Pediküre, Wimpernverlängerung
-            und Waxing — präzise, hygienisch, in ruhigem Atelier-Ambiente.
+            Studio in {site.city} für Wimpernverlängerung, Waxing, Maniküre
+            und Pediküre — präzise, hygienisch, in ruhigem Atelier.
           </p>
           <p className="mt-6 text-[11px] font-semibold uppercase tracking-[0.22em] text-amber-soft">
             {site.tagline}

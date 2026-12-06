@@ -1,9 +1,8 @@
-import Link from "next/link";
 import { site } from "@/lib/site";
 
 export function CtaBand({
   title = "Bereit für Ihren Termin?",
-  text = "Buchen Sie Maniküre, Wimpern oder Waxing — wir freuen uns auf Sie im Atelier.",
+  text = "Buchen Sie Wimpern, Waxing, Maniküre oder Pediküre — wir freuen uns auf Sie.",
 }: {
   title?: string;
   text?: string;
@@ -27,12 +26,14 @@ export function CtaBand({
           >
             {site.phone}
           </a>
-          <Link
-            href="/termin"
+          <a
+            href={site.bookingHref}
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-sm border border-mist/35 px-5 py-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-mist transition hover:border-amber-soft hover:text-amber-soft"
           >
-            Online anfragen
-          </Link>
+            Termin buchen
+          </a>
         </div>
       </div>
     </section>

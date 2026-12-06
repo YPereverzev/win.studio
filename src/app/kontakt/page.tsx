@@ -21,9 +21,9 @@ export default function KontaktPage() {
       />
 
       <section className="bg-mist px-5 py-20 lg:px-8">
-        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2">
+        <div className="mx-auto max-w-7xl">
           <Reveal>
-            <div className="space-y-8">
+            <div className="max-w-md space-y-8">
               <div>
                 <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-amber-deep">
                   Telefon &amp; WhatsApp
@@ -79,48 +79,6 @@ export default function KontaktPage() {
                 </ul>
               </div>
             </div>
-          </Reveal>
-
-          <Reveal delay={100}>
-            <form className="space-y-4 border border-ink/10 bg-white/40 p-6 sm:p-8">
-              <p className="font-display text-2xl text-ink">Nachricht senden</p>
-              <label className="block text-sm text-ink-muted">
-                Name
-                <input
-                  name="name"
-                  required
-                  className="mt-1.5 w-full border border-ink/15 bg-mist px-3 py-2.5 text-ink outline-none ring-amber/40 focus:ring-2"
-                />
-              </label>
-              <label className="block text-sm text-ink-muted">
-                E-Mail
-                <input
-                  type="email"
-                  name="email"
-                  required
-                  className="mt-1.5 w-full border border-ink/15 bg-mist px-3 py-2.5 text-ink outline-none ring-amber/40 focus:ring-2"
-                />
-              </label>
-              <label className="block text-sm text-ink-muted">
-                Nachricht
-                <textarea
-                  name="message"
-                  rows={4}
-                  required
-                  className="mt-1.5 w-full border border-ink/15 bg-mist px-3 py-2.5 text-ink outline-none ring-amber/40 focus:ring-2"
-                />
-              </label>
-              <button
-                type="submit"
-                className="rounded-sm bg-amber px-6 py-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-white transition hover:bg-amber-soft"
-              >
-                Absenden (Demo)
-              </button>
-              <p className="text-xs text-ink-muted">
-                Formular ist nur zur Demonstration — keine Daten werden
-                versendet.
-              </p>
-            </form>
           </Reveal>
         </div>
       </section>

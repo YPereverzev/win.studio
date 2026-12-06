@@ -59,12 +59,14 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Link
-            href="/termin"
+          <a
+            href={site.bookingHref}
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden rounded-sm bg-amber px-4 py-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-white transition hover:bg-amber-soft sm:inline-flex"
           >
             Termin buchen
-          </Link>
+          </a>
           <button
             type="button"
             aria-label={open ? "Menü schließen" : "Menü öffnen"}
@@ -111,12 +113,14 @@ export function Header() {
               </li>
             ))}
             <li className="pt-4">
-              <Link
-                href="/termin"
+              <a
+                href={site.bookingHref}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex rounded-sm bg-amber px-5 py-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-white"
               >
                 Termin buchen
-              </Link>
+              </a>
             </li>
           </ul>
         </nav>

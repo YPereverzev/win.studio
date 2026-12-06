@@ -54,10 +54,10 @@ export default function WaxingPage() {
             </p>
           </Reveal>
           <Reveal delay={100}>
-            <div className="relative aspect-[5/4] overflow-hidden">
+            <div className="relative aspect-[3/4] overflow-hidden">
               <Image
                 src={images.studio}
-                alt="Ruhiges Behandlungsambiente"
+                alt="Waxing am Bein"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"

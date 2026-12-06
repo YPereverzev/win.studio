@@ -20,35 +20,34 @@ export default function HomePage() {
       <section className="relative isolate min-h-[100svh] overflow-hidden bg-ink text-mist">
         <Image
           src={images.hero}
-          alt="Gepflegte Nägel im Atelierlicht"
+          alt="Hand mit dunkler Maniküre"
           fill
           priority
-          className="object-cover object-center opacity-50 animate-drift"
+          className="object-cover object-center animate-drift"
           sizes="100vw"
         />
-        {/* <div className="absolute inset-0 bg-steam-glow opacity-90" /> */}
-        {/* <div className="absolute inset-0   opacity-0" /> */}
-        {/* <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/30" /> */}
-        {/* <div className="absolute inset-0 grain" /> */}
+        <div aria-hidden className="scrim-hero absolute inset-0" />
 
         <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-5 pb-20 pt-28 lg:px-8 lg:pb-24">
           <p className="animate-fade-up font-display text-5xl tracking-tight text-mist sm:text-6xl lg:text-7xl">
             {site.name}
           </p>
           <h1 className="mt-5 max-w-2xl animate-fade-up-delay font-display text-2xl leading-snug text-mist/90 sm:text-3xl lg:text-4xl">
-            Maniküre, Wimpern &amp; Waxing in {site.city}
+            Wimpern, Waxing, Maniküre &amp; Pediküre in {site.city}
           </h1>
           <p className="mt-5 max-w-lg animate-fade-up-late text-base leading-relaxed text-mist/70">
-            Präzise Beauty-Behandlungen in ruhigem Atelier-Ambiente — für Hände,
-            Blick und glatte Haut.
+            Präzise Behandlungen in ruhigem Atelier — für Wimpern, glatte Haut,
+            Hände und Füße.
           </p>
           <div className="mt-9 flex animate-fade-up-late flex-wrap gap-3">
-            <Link
-              href="/termin"
+            <a
+              href={site.bookingHref}
+              target="_blank"
+              rel="noopener noreferrer"
               className="rounded-sm bg-amber px-6 py-3.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-white transition hover:bg-amber-soft"
             >
               Termin buchen
-            </Link>
+            </a>
             <Link
               href="/preise"
               className="rounded-sm border border-mist/35 px-6 py-3.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-mist transition hover:border-amber-soft hover:text-amber-soft"
@@ -83,6 +82,7 @@ export default function HomePage() {
                       className="object-cover transition duration-700 group-hover:scale-105"
                       sizes="(max-width: 1024px) 100vw, 33vw"
                     />
+                    <div aria-hidden className="scrim-card absolute inset-0" />
                     <div className="absolute inset-x-0 bottom-0 p-6 text-mist">
                       <h3 className="font-display text-2xl tracking-tight">
                         {s.title}
@@ -107,13 +107,13 @@ export default function HomePage() {
         <div className="pointer-events-none absolute left-1/4 top-0 h-64 w-64 rounded-full bg-amber/10 blur-3xl steam-orb" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
           <Reveal>
-            <div className="relative aspect-[5/4] overflow-hidden">
+            <div className="relative aspect-[3/4] overflow-hidden">
               <Image
                 src={images.eyelashExtension}
-                alt="Schrank mit Nagellacken im Atelier"
+                alt="Sitzecke im Studio mit WIN Studio Leuchtschrift"
                 fill
                 className="object-cover object-center"
-                sizes="(max-width: 1024px) 100vw, 50vw"
+                sizes="(max-width: 1024px) 100vw, 40vw"
               />
             </div>
           </Reveal>
@@ -122,13 +122,12 @@ export default function HomePage() {
               Willkommen bei {site.shortName}
             </p>
             <h2 className="mt-4 font-display text-3xl tracking-tight sm:text-4xl">
-              Nagelstudio mit Liebe zum Detail
+              Studio mit Liebe zum Detail
             </h2>
             <p className="mt-5 text-sm leading-relaxed text-mist/70 sm:text-base">
-              Wir heißen Sie in unserem gemütlichen Atelier willkommen. Service,
-              Angebote und Komfort sind darauf ausgerichtet, dass Sie mit
-              hochwertigen Ergebnissen und erfüllten Erwartungen gehen — ob
-              Maniküre zwischendurch, Wimpern-Neuset oder sanftes Waxing.
+              Wir heißen Sie in unserem Studio willkommen. Wimpernverlängerung,
+              Waxing, Maniküre und Pediküre — mit Sorgfalt, damit das Ergebnis
+              zu Ihnen passt.
             </p>
             <Link
               href="/ueber-uns"
@@ -174,7 +173,7 @@ export default function HomePage() {
               Standort
             </p>
             <h2 className="mt-3 font-display text-3xl tracking-tight text-ink sm:text-4xl">
-              Maniküre &amp; Beauty in {site.city}
+              Wimpern, Waxing, Maniküre und Pediküre in {site.city}
             </h2>
           </Reveal>
           <div className="mt-12 grid max-w-md gap-8">

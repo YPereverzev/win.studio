@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: `%s · ${site.name}`,
   },
   description:
-    `Nagelstudio in ${site.city}: Maniküre, Pediküre, Wimpernverlängerung und Waxing — präzise Pflege in ruhigem Atelier-Ambiente.`,
+    `Studio in ${site.city}: Wimpernverlängerung, Waxing, Maniküre und Pediküre — präzise Pflege in ruhigem Atelier.`,
 };
 
 export default function RootLayout({

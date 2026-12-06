@@ -1,12 +1,13 @@
 export const site = {
   name: "WIN.Studio",
   shortName: "WIN.Studio",
-  tagline: "Maniküre · Wimpern · Waxing",
+  tagline: "Wimpern · Waxing · Maniküre · Pediküre",
   city: "Grünberg",
-  phone: "0152 31655018",
+  phone: "+49 152 31655018",
   phoneHref: "tel:+4915231655018",
-  whatsapp: "0152 31655018",
+  whatsapp: "+49 152 31655018",
   whatsappHref: "https://wa.me/4915231655018",
+  bookingHref: "https://buchung.treatwell.de/ort/441803/menue/",
   instagram: "https://www.instagram.com/win.studio2024_/",
   instagramHandle: "@win.studio2024_",
   email: "win.studio2024@icloud.com",
@@ -26,21 +27,15 @@ export const openingHours = [
 ] as const;
 
 export const nav = [
-  { href: "/manikuere", label: "Maniküre & Pediküre" },
   { href: "/wimpern", label: "Wimpern" },
   { href: "/waxing", label: "Waxing" },
+  { href: "/manikuere", label: "Maniküre & Pediküre" },
   { href: "/preise", label: "Preise" },
   { href: "/ueber-uns", label: "Über uns" },
   { href: "/kontakt", label: "Kontakt" },
 ] as const;
 
 export const services = [
-  {
-    href: "/manikuere",
-    title: "Maniküre & Pediküre",
-    lead: "Präzise Nagelpflege von klassisch bis Gel — Hände und Füße in ruhigem Atelier-Ambiente.",
-    imageKey: "nails" as const,
-  },
   {
     href: "/wimpern",
     title: "Wimpernverlängerung",
@@ -52,6 +47,12 @@ export const services = [
     title: "Waxing & Epilation",
     lead: "Sanfte Wachsbehandlung für Gesicht und Körper — glatte Haut mit klaren Hygienestandards.",
     imageKey: "waxing" as const,
+  },
+  {
+    href: "/manikuere",
+    title: "Maniküre & Pediküre",
+    lead: "Präzise Nagelpflege von klassisch bis Gel — Hände und Füße in ruhigem Atelier-Ambiente.",
+    imageKey: "nails" as const,
   },
 ] as const;
 
@@ -80,7 +81,10 @@ export const nailExtensionPrices = [
     price: "90 €",
   },
   { label: "Nagelverlängerung Ausfüllen", price: "65 €" },
-  { label: "Nagelverlängerung Ausfüllen mit French oder Design", price: "70 €" },
+  {
+    label: "Nagelverlängerung Ausfüllen mit French oder Design",
+    price: "70 €",
+  },
   { label: "Nagelverlängerung oder Gellack entfernen", price: "20 €" },
 ] as const;
 
@@ -167,14 +171,14 @@ export const locations = [
   {
     name: "WIN.Studio",
     address: "Gießener Str. 4, 35305 Grünberg",
-    focus: "Maniküre, Wimpern & Waxing",
+    focus: "Wimpern, Waxing, Maniküre & Pediküre",
   },
 ] as const;
 
 export const strengths = [
   {
     title: "Präzision",
-    text: "Erfahrene Meisterinnen mit individuellem Blick für Form, Länge und Hauttyp.",
+    text: "Sorgfältige Arbeit an Wimpern, Haut und Nägeln — mit Blick für Form, Länge und Hauttyp.",
   },
   {
     title: "Hygiene",
@@ -183,10 +187,6 @@ export const strengths = [
   {
     title: "Qualität",
     text: "Ausgewählte Produkte und Materialien — langanhaltend, hautverträglich, modern.",
-  },
-  {
-    title: "55.000+ Gäste",
-    text: "Viele Stammkundinnen und -kunden, die für Pflege und Atmosphäre wiederkommen.",
   },
 ] as const;
 
@@ -224,7 +224,7 @@ export const faqsHome = [
   },
   {
     q: "Kann man einen Gutschein verschenken?",
-    a: "Ja. Gutscheine für Maniküre, Pediküre, Wimpern oder Waxing eignen sich für Geburtstag, Jahrestag oder als kleine Aufmerksamkeit.",
+    a: "Ja. Gutscheine für Wimpern, Waxing, Maniküre oder Pediküre eignen sich für Geburtstag, Jahrestag oder als kleine Aufmerksamkeit.",
   },
 ] as const;
 
@@ -292,14 +292,15 @@ export const nailWorkPhotos = [
 
 /** Atmospheric stock imagery (Unsplash) — original, not from the source site */
 export const images = {
-  hero: "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=2000&q=80",
+  hero: salonPhoto("hero.jpg"),
   nails: salonPhoto("nails_franch.jpg"),
   lashes: salonPhoto("eyebrow_extensions.jpg"),
   waxing: salonPhoto("eyelash_extension_area.jpg"),
-  studio: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=80",
-  /** Home “Nagelstudio mit Liebe zum Detail” strip */
-  eyelashExtension: salonPhoto("cabinet_for_nail_polishes.jpg"),
-  detail: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1600&q=80",
+  studio: salonPhoto("waxing.jpg"),
+  /** Home “Studio mit Liebe zum Detail” strip */
+  eyelashExtension: salonPhoto("salon_room.jpg"),
+  detail: salonPhoto("lash_detail.jpg"),
   gift: "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1200&q=80",
-  hands: "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1600&q=80",
+  hands:
+    "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1600&q=80",
 } as const;

@@ -8,7 +8,7 @@ import { images, locations, site, strengths } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Über uns",
   description:
-    "Lernen Sie WIN.Studio kennen — Nagelstudio in Grünberg für Maniküre, Wimpern und Waxing.",
+    "WIN.Studio in Grünberg — Wimpernverlängerung, Waxing, Maniküre und Pediküre.",
 };
 
 export default function UeberUnsPage() {
@@ -17,7 +17,7 @@ export default function UeberUnsPage() {
       <PageHero
         eyebrow="Das Atelier"
         title={`Über ${site.name}`}
-        lead="Ein engagiertes Team, klare Qualitätsstandards und ein Ambiente, in dem Sie ankommen und durchatmen können."
+        lead="Wimpernverlängerung, Waxing, Maniküre und Pediküre — mit klaren Qualitätsstandards und einem Ambiente, in dem Sie ankommen können."
         image={images.studio}
       />
 
@@ -25,18 +25,17 @@ export default function UeberUnsPage() {
         <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
           <Reveal>
             <h2 className="font-display text-3xl tracking-tight text-ink sm:text-4xl">
-              Warum unser Salon?
+              Warum WIN.Studio?
             </h2>
             <p className="mt-5 text-sm leading-relaxed text-ink-muted sm:text-base">
-              Wir gelten als echte Profis, weil unser Team sich kontinuierlich
-              weiterbildet und Qualifizierungen ernst nimmt. Klare Abläufe und
-              hohe Standards sind selbstverständlich — und jeder Gast bekommt
-              Aufmerksamkeit und Fürsorge.
+              Wir arbeiten präzise an Wimpern, bei der Haarentfernung und an
+              den Nägeln und bilden uns regelmäßig weiter. Klare Abläufe
+              und hohe Standards sind selbstverständlich — jeder Gast bekommt
+              Aufmerksamkeit.
             </p>
             <p className="mt-4 text-sm leading-relaxed text-ink-muted sm:text-base">
-              Unser Stil verbindet Eleganz mit entspannter Atmosphäre: Hier
-              erleben Sie nicht nur Handpflege oder Wimpern, sondern ein
-              ruhiges Wohlfühlerlebnis.
+              Wimpernverlängerung, Waxing, Maniküre und Pediküre in ruhiger
+              Atmosphäre, mit Sorgfalt bei jedem Detail.
             </p>
           </Reveal>
           <Reveal delay={100}>
@@ -77,7 +76,7 @@ export default function UeberUnsPage() {
         <div className="mx-auto max-w-7xl">
           <Reveal>
             <h2 className="font-display text-3xl tracking-tight text-ink sm:text-4xl">
-              Unser Salon
+              Unser Studio
             </h2>
           </Reveal>
           <div className="mt-12 grid max-w-md gap-8">

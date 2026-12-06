@@ -18,7 +18,7 @@ import {
 export const metadata: Metadata = {
   title: "Preise",
   description:
-    "Transparente Preise für Maniküre, Pediküre, Wimpernverlängerung und Waxing bei WIN.Studio Grünberg.",
+    "Transparente Preise für Wimpernverlängerung, Waxing, Maniküre und Pediküre bei WIN.Studio Grünberg.",
 };
 
 export default function PreisePage() {
@@ -27,7 +27,7 @@ export default function PreisePage() {
       <PageHero
         eyebrow="Transparent"
         title="Unsere Preise"
-        lead="Maniküre, Pediküre, Wimpern, Augenbrauen und Waxing — die aktuelle Preisliste von WIN.Studio."
+        lead="Wimpern, Waxing, Maniküre, Pediküre und Augenbrauen — die aktuelle Preisliste von WIN.Studio."
         image={images.detail}
       />
 
