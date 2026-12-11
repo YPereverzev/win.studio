@@ -39,7 +39,7 @@ export const services = [
   {
     href: "/wimpern",
     title: "Wimpernverlängerung",
-    lead: "Natürlicher Schwung oder dramatischer Look — Einzelwimpern, Volumen und Auffüllen.",
+    lead: "Natürlicher Schwung oder dramatischer Look — Einzelwimpern, Volumen und Auffüllen. Wimpernverlängerung mit UV-Licht.",
     imageKey: "lashes" as const,
   },
   {

@@ -20,7 +20,7 @@ export default function HomePage() {
       <section className="relative isolate min-h-[100svh] overflow-hidden bg-ink text-mist">
         <Image
           src={images.hero}
-          alt="Hand mit dunkler Maniküre"
+          alt="Sitzecke im Studio mit WIN Studio Leuchtschrift"
           fill
           priority
           className="object-cover object-center animate-drift"
@@ -37,7 +37,7 @@ export default function HomePage() {
           </h1>
           <p className="mt-5 max-w-lg animate-fade-up-late text-base leading-relaxed text-mist/70">
             Präzise Behandlungen in ruhigem Atelier — für Wimpern, glatte Haut,
-            Hände und Füße.
+            Hände und Füße. Die coolsten Wimpern in der Umgebung.
           </p>
           <div className="mt-9 flex animate-fade-up-late flex-wrap gap-3">
             <a
@@ -110,7 +110,7 @@ export default function HomePage() {
             <div className="relative aspect-[3/4] overflow-hidden">
               <Image
                 src={images.eyelashExtension}
-                alt="Sitzecke im Studio mit WIN Studio Leuchtschrift"
+                alt="Wartebereich mit Sesseln und Neonschrift More than Lashes"
                 fill
                 className="object-cover object-center"
                 sizes="(max-width: 1024px) 100vw, 40vw"
